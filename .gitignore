@@ -41,4 +41,8 @@ next-env.d.ts
 
 ./idea/
 idea/
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
